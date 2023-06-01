@@ -3,7 +3,7 @@
 ***
 
 # Welcome to the StardustMC wiki!
-Here you will find detailed information on the server rules, list of datapacks and plugins used on the server, and also detailed command usage for plugins.
+Here you will find detailed information on the server rules, list of datapacks and plugins used on the server, and also detailed command usage for plugins. The sidebar should take you to the respective pages.
 
 
 ## Wait, why here and not Miraheze?
