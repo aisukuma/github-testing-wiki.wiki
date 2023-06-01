@@ -1,3 +1,7 @@
-asd
+**Main Page**
+* [https://github.com/aisukuma/github-testing-wiki/wiki](Main Page)
 
-aeerr
+**Wiki**
+* Rules
+* Datapacks
+* Plugins
