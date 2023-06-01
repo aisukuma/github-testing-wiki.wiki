@@ -1,4 +1,4 @@
-![StardustMC Title Logo](https://cdn.discordapp.com/attachments/1002216414335221841/1113617421601886258/Logo_-_White.png)
+![StardustMC Title Logo Thingy](https://github.com/aisukuma/github-testing-wiki/assets/22802219/ddf06127-d60b-4e16-a301-d2052fb5b671)
 
 ***
 
@@ -12,3 +12,4 @@ As much as I do not want to pain Tera even more, hosting it here where catter an
 
 ## So what will be different than the previous season of StardustMC?
 Lots of changes and lots of preparation. Especially hosting StardustMC on better server hardware ~~and it is not on one of those hosts~~.
+
