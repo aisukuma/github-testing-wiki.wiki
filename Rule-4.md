@@ -1,1 +1,0 @@
-This list details what is and what is not allowed on the StardustMC server.
