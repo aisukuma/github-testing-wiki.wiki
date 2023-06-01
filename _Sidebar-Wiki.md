@@ -1,7 +1,7 @@
 **Main Page**
-* [Main Page](https://github.com/aisukuma/github-testing-wiki/wiki)
+* [Home](https://github.com/aisukuma/github-testing-wiki/wiki)
 
-**Wiki**
+**StardustMC Season 2**
 * Rules
 * Datapacks
 * Plugins
