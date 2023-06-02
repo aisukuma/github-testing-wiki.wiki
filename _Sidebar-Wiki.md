@@ -3,8 +3,8 @@
 
 **StardustMC Season 2**
 * [Basic Server Info](https://github.com/aisukuma/github-testing-wiki/wiki/%5B01%5D-StardustMC-Information)
-* [Rules (1/3)](https://github.com/aisukuma/github-testing-wiki/wiki/%5B02a%5D-StardustMC-Server-Rules) - General Rules
-* [Rules (2/3)](https://github.com/aisukuma/github-testing-wiki/wiki/%5B02b%5D-Clarification-on-Exploits,-Griefing,-and-Spamming) - Clarification on Exploits/Griefing/Spamming
+* [Rules (1/3)](https://github.com/aisukuma/github-testing-wiki/wiki/%5B02a%5D-StardustMC-Server-Rules)
+* [Rules (2/3)](https://github.com/aisukuma/github-testing-wiki/wiki/%5B02b%5D-Clarification-on-Exploits,-Griefing,-and-Spamming)
 * Rules (3/3)
 * Datapacks
 * Plugins
