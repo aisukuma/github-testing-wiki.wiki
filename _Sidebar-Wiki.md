@@ -3,8 +3,9 @@
 
 **StardustMC Season 2**
 * Basic Server Info
-* Rules (1/2)
-* Rules (2/2)
+* Rules (1/3)
+* Rules (2/3)
+* Rules (3/3)
 * Datapacks
 * Plugins
 
