@@ -12,7 +12,5 @@ Server Location: `Ashburn, VA, USA`
 
 [Test your ping here!](https://bloom.host/locations/) (Look for your ping under `Ashburn, VA (US)`.
 
-# General Information
-
 # Basic FAQ
 
