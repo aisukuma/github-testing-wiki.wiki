@@ -1,6 +1,7 @@
-![StardustMC Title Logo Thingy](https://github.com/aisukuma/github-testing-wiki/assets/22802219/ddf06127-d60b-4e16-a301-d2052fb5b671)
+![Logo3](https://github.com/aisukuma/github-testing-wiki/assets/22802219/5a2e410c-f761-4541-ba01-2c4e81635b5e)
 
 ***
+
 
 # Welcome to the StardustMC wiki!
 Here you will find detailed information on the server rules, list of datapacks and plugins used on the server, and also detailed command usage for plugins. The sidebar should take you to the respective pages.
